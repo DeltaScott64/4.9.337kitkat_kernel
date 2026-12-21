@@ -1,0 +1,336 @@
+make[1]: Entering directory '/home/ryoko/4.9.337kitkat_kernel/out'
+  CHK     include/config/kernel.release
+  GEN     ./Makefile
+  CHK     include/generated/uapi/linux/version.h
+  CHK     include/generated/utsrelease.h
+  Using .. as source for kernel
+  CHK     scripts/mod/devicetable-offsets.h
+  CHK     include/generated/timeconst.h
+  CHK     include/generated/bounds.h
+  CHK     include/generated/asm-offsets.h
+  CALL    ../scripts/checksyscalls.sh
+  CHK     include/generated/compile.h
+  CHK     kernel/config_data.h
+../drivers/kernelsu/Kbuild:94: "KSU_GIT_VERSION not defined! It is better to make KernelSU-Next a git repository!"
+-- KernelSU-Next version fallback: 33294
+../drivers/kernelsu/Kbuild:114: "KSU_VERSION_TAG not defined! It is better to make KernelSU-Next a git submodule!"
+-- KernelSU-Next tag: v0.0.1
+-- KernelSU-Next Manager signature size: 0x3e6
+-- KernelSU-Next Manager signature hash: 79e590113c4c4c0c222978e413a5faa801666957b1212a328e46c00c69821bf7
+-- KernelSU-Next: Hook mode: Manual
+  LD      drivers/lguest/built-in.o
+  CC      drivers/leds/led-core.o
+  LD      drivers/macintosh/built-in.o
+  CC      drivers/mailbox/mailbox.o
+  CC      drivers/md/dm-uevent.o
+  CC      drivers/kernelsu/core/init.o
+  LD      drivers/media/common/b2c2/built-in.o
+  LD      drivers/media/common/saa7146/built-in.o
+  LD      drivers/media/common/siano/built-in.o
+  LD      drivers/media/common/v4l2-tpg/built-in.o
+  CC      drivers/mfd/mfd-core.o
+  LD      drivers/media/common/built-in.o
+  LD      drivers/media/firewire/built-in.o
+  CC      drivers/leds/led-class.o
+  LD      drivers/media/i2c/soc_camera/built-in.o
+  LD      drivers/media/i2c/built-in.o
+  LD      drivers/media/mmc/siano/built-in.o
+  LD      drivers/media/mmc/built-in.o
+  LD      drivers/media/pci/b2c2/built-in.o
+  LD      drivers/media/pci/ddbridge/built-in.o
+  LD      drivers/media/pci/dm1105/built-in.o
+  LD      drivers/media/pci/mantis/built-in.o
+  LD      drivers/media/pci/netup_unidvb/built-in.o
+  LD      drivers/media/pci/ngene/built-in.o
+  LD      drivers/media/pci/pluto2/built-in.o
+  LD      drivers/media/pci/pt1/built-in.o
+  LD      drivers/media/pci/pt3/built-in.o
+  LD      drivers/media/pci/saa7146/built-in.o
+  LD      drivers/media/pci/smipcie/built-in.o
+  LD      drivers/media/pci/ttpci/built-in.o
+  LD      drivers/media/pci/built-in.o
+  CC      drivers/media/platform/msm/adsp_shmem/adsp-shmem-device.o
+  LD      drivers/media/platform/msm/broadcast/built-in.o
+  LD      drivers/media/radio/built-in.o
+  CC      drivers/leds/led-triggers.o
+  CC      drivers/leds/leds-qti-tri-led.o
+  LD      drivers/mailbox/built-in.o
+  CC      drivers/leds/leds-ktd2692.o
+  CC      drivers/mfd/qcom-i2c-pmic.o
+  CC      drivers/md/dm.o
+  CC      drivers/kernelsu/compat/kernel_compat.o
+  LD      drivers/media/rc/keymaps/built-in.o
+  LD      drivers/media/rc/built-in.o
+  CC      drivers/mfd/qcom-spmi-pmic.o
+  LD      drivers/media/platform/msm/adsp_shmem/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/camera/camera.o
+  CC      drivers/mfd/s2mu004_core.o
+  LD      drivers/media/platform/omap/built-in.o
+  LD      drivers/misc/cb710/built-in.o
+  CC      drivers/misc/dev_ril_bridge/dev_ril_bridge.o
+  CC      drivers/leds/leds-qpnp-flash-v2.o
+  CC      drivers/mmc/card/block.o
+  CC      drivers/md/dm-table.o
+  CC      drivers/mfd/s2mu004_irq.o
+  CC      drivers/kernelsu/feature/kernel_umount.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/camera/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/common/msm_camera_io_util.o
+  CC      drivers/mmc/card/queue.o
+  LD      drivers/misc/dev_ril_bridge/built-in.o
+  LD      drivers/misc/eeprom/built-in.o
+  LD      drivers/misc/lis3lv02d/built-in.o
+  LD      drivers/misc/mic/bus/built-in.o
+  LD      drivers/misc/mic/built-in.o
+  LD      drivers/misc/ti-st/built-in.o
+  CC      drivers/misc/hdcp_qseecom.o
+  CC      drivers/mfd/syscon.o
+  CC      drivers/leds/leds-qpnp-flash-common.o
+  CC      drivers/md/dm-target.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/common/cam_smmu_api.o
+  CC      drivers/kernelsu/feature/sulog.o
+  CC      drivers/misc/msm_hdcp.o
+  LD      drivers/mfd/built-in.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_dev.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_core.o
+  LD      drivers/mmc/card/mmc_block.o
+  LD      drivers/mmc/card/built-in.o
+  CC      drivers/leds/leds-qpnp-vibrator-ldo.o
+  CC      drivers/mmc/core/core.o
+  CC      drivers/kernelsu/feature/sucompat.o
+  CC      drivers/md/dm-linear.o
+  CC      drivers/misc/qseecom.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/common/cam_hw_ops.o
+  CC      drivers/leds/trigger/ledtrig-timer.o
+  CC      drivers/md/dm-stripe.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/common/cam_soc_api.o
+  LD      drivers/leds/trigger/built-in.o
+  LD      drivers/leds/built-in.o
+  CC      drivers/kernelsu/hook/hook_manager.o
+  LD      drivers/media/spi/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/fd/msm_fd_dev.o
+  CC      drivers/media/platform/msm/vidc_3x/msm_v4l2_vidc.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_base.o
+  CC      drivers/kernelsu/hook/lsm_hooks.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/common/built-in.o
+  CC      drivers/mmc/host/sdhci.o
+  CC      drivers/md/dm-ioctl.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/fd/msm_fd_hw.o
+  CC      drivers/mmc/core/bus.o
+  CC      drivers/media/platform/msm/vidc_3x/msm_vidc_common.o
+  CC      drivers/kernelsu/hook/setuid_hook.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_formats.o
+  CC      drivers/mmc/core/host.o
+  CC      drivers/md/dm-io.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/fd/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/isp/msm_isp.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_util.o
+  CC      drivers/kernelsu/extras.o
+  CC      drivers/mmc/core/mmc.o
+  CC      drivers/mmc/host/sdhci-pltfm.o
+  CC      drivers/md/dm-kcopyd.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/isp/msm_buf_mgr.o
+  CC      drivers/kernelsu/infra/file_wrapper.o
+  CC      drivers/misc/uid_sys_stats.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_io_util.o
+  CC      drivers/mmc/host/sdhci-msm.o
+  CC      drivers/kernelsu/infra/event_queue.o
+  CC      drivers/md/dm-sysfs.o
+  CC      drivers/media/platform/msm/vidc_3x/msm_vidc.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_smmu.o
+  LD      drivers/misc/built-in.o
+  CC      drivers/md/dm-stats.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/isp/msm_isp_util.o
+  CC      drivers/mmc/core/mmc_ops.o
+  CC      drivers/kernelsu/infra/seccomp_cache.o
+  CC      drivers/kernelsu/infra/su_mount_ns.o
+  CC      drivers/kernelsu/manager/apk_sign.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_r1_wb.o
+  CC      drivers/mmc/core/sd.o
+  CC      drivers/media/platform/msm/vidc_3x/msm_vdec.o
+  CC      drivers/md/dm-rq.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_r1_pipe.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/ispif/msm_ispif.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/isp/msm_isp_axi_util.o
+  CC      drivers/kernelsu/manager/throne_tracker.o
+  CC      drivers/mmc/host/sdhci-msm-ice.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_r1_ctl.o
+  CC      drivers/mmc/core/sd_ops.o
+  CC      drivers/md/dm-builtin.o
+  CC      drivers/media/platform/msm/vidc_3x/msm_venc.o
+  CC      drivers/mmc/host/cmdq_hci.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_r1.o
+  CC      drivers/mmc/core/sdio.o
+  CC      drivers/md/dm-bufio.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/ispif/built-in.o
+  LD      drivers/media/tuners/built-in.o
+  CC      drivers/md/dm-crypt.o
+  CC      drivers/kernelsu/manager/pkg_observer.o
+  CC      drivers/kernelsu/policy/allowlist.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_r3.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/isp/msm_isp_stats_util.o
+  CC      drivers/mmc/core/sdio_ops.o
+  LD      drivers/mmc/host/built-in.o
+  CC      drivers/muic/muic_core.o
+  CC      drivers/media/platform/msm/vidc_3x/msm_smem.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/jpeg_10/msm_jpeg_dev.o
+  CC      drivers/md/dm-default-key.o
+  CC      drivers/mmc/core/sdio_bus.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/isp/msm_isp47.o
+  CC      drivers/muic/s2mu004-muic.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_sync.o
+../drivers/kernelsu/policy/allowlist.c:433:23: error: incompatible pointer types passing 'u32 *' (aka 'unsigned int *') to parameter of type 'const char *' [-Werror,-Wincompatible-pointer-types]
+        if (kernel_write(fp, &magic, sizeof(magic), &off) != sizeof(magic)) {
+                             ^~~~~~
+../include/linux/fs.h:2774:56: note: passing argument to parameter here
+extern ssize_t kernel_write(struct file *, const char *, size_t, loff_t);
+                                                       ^
+../drivers/kernelsu/policy/allowlist.c:438:23: error: incompatible pointer types passing 'u32 *' (aka 'unsigned int *') to parameter of type 'const char *' [-Werror,-Wincompatible-pointer-types]
+        if (kernel_write(fp, &version, sizeof(version), &off) != sizeof(version)) {
+                             ^~~~~~~~
+../include/linux/fs.h:2774:56: note: passing argument to parameter here
+extern ssize_t kernel_write(struct file *, const char *, size_t, loff_t);
+                                                       ^
+../drivers/kernelsu/policy/allowlist.c:448:26: error: incompatible pointer types passing 'struct app_profile *' to parameter of type 'const char *' [-Werror,-Wincompatible-pointer-types]
+        kernel_write(fp, &p->profile, sizeof(p->profile), &off);
+                         ^~~~~~~~~~~
+../include/linux/fs.h:2774:56: note: passing argument to parameter here
+extern ssize_t kernel_write(struct file *, const char *, size_t, loff_t);
+                                                       ^
+3 errors generated.
+make[3]: *** [../scripts/Makefile.build:342: drivers/kernelsu/policy/allowlist.o] Error 1
+make[2]: *** [../scripts/Makefile.build:656: drivers/kernelsu] Error 2
+make[2]: *** Waiting for unfinished jobs....
+  LD      drivers/media/usb/b2c2/built-in.o
+  LD      drivers/media/usb/dvb-usb/built-in.o
+  CC      drivers/media/platform/msm/vidc_3x/msm_vidc_debug.o
+  LD      drivers/media/usb/dvb-usb-v2/built-in.o
+  CC      drivers/md/dm-verity-fec.o
+  LD      drivers/media/usb/s2255/built-in.o
+  LD      drivers/media/usb/siano/built-in.o
+  LD      drivers/media/usb/stkwebcam/built-in.o
+  LD      drivers/media/usb/ttusb-budget/built-in.o
+  LD      drivers/media/usb/ttusb-dec/built-in.o
+  LD      drivers/media/usb/zr364xx/built-in.o
+  LD      drivers/media/usb/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/jpeg_10/msm_jpeg_sync.o
+  CC      drivers/mmc/core/sdio_cis.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/msm_buf_mgr/msm_generic_buf_mgr.o
+  CC      drivers/muic/s2mu004-muic-sysfs.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/isp/msm_isp46.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_debug.o
+  CC      drivers/mmc/core/sdio_io.o
+  CC      drivers/md/dm-verity-target.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/msm_buf_mgr/built-in.o
+  CC      drivers/mmc/core/sdio_irq.o
+  CC      drivers/muic/muic_manager.o
+  CC      drivers/media/platform/msm/vidc_3x/msm_vidc_res_parse.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/jpeg_10/msm_jpeg_core.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/jpeg_10/msm_jpeg_hw.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/isp/msm_isp44.o
+  CC      drivers/mmc/core/quirks.o
+  CC      drivers/muic/muic_usb_notification_manager.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_r1_debug.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/msm_vb2/msm_vb2.o
+  CC      drivers/md/dm-req-crypt.o
+  CC      drivers/mmc/core/slot-gpio.o
+  CC      drivers/media/platform/msm/vidc_3x/venus_hfi.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/jpeg_10/msm_jpeg_platform.o
+  CC      drivers/muic/muic_notifier.o
+  CC      drivers/media/platform/msm/sde/rotator/sde_rotator_r3_debug.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/msm_vb2/built-in.o
+  CC      drivers/media/v4l2-core/v4l2-dev.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/isp/msm_isp40.o
+  CC      drivers/muic/s2mu004-muic-afc.o
+  CC      drivers/mmc/core/pwrseq.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/jpeg_10/built-in.o
+  CC      drivers/mmc/core/debugfs.o
+  LD      drivers/media/platform/msm/sde/rotator/built-in.o
+  LD      drivers/media/platform/msm/sde/built-in.o
+  CC      drivers/md/dm-bow.o
+  CC      drivers/media/v4l2-core/v4l2-ioctl.o
+  LD      drivers/muic/built-in.o
+  CC      drivers/media/media-device.o
+  LD      drivers/md/dm-mod.o
+  CC      drivers/media/platform/msm/vidc_3x/hfi_response_handler.o
+  LD      drivers/md/dm-verity.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/pproc/cpp/msm_cpp_soc.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/isp/built-in.o
+  CC      drivers/media/media-devnode.o
+  LD      drivers/mmc/core/mmc_core.o
+  LD      drivers/mmc/core/built-in.o
+  LD      drivers/mmc/built-in.o
+  CC      drivers/media/platform/msm/vidc_3x/hfi_packetization.o
+  LD      drivers/md/built-in.o
+  CC      drivers/media/v4l2-core/v4l2-device.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/pproc/cpp/msm_cpp.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/actuator/msm_actuator.o
+  CC      drivers/media/platform/msm/vidc_3x/vidc_hfi.o
+  CC      drivers/media/v4l2-core/v4l2-fh.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/msm.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/cci/msm_cci.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/csid/msm_csid.o
+  CC      drivers/media/v4l2-core/v4l2-event.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/csiphy/msm_csiphy.o
+  CC      drivers/media/platform/msm/vidc_3x/venus_boot.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/actuator/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/eeprom/msm_eeprom.o
+  CC      drivers/media/v4l2-core/v4l2-ctrls.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/flash/msm_flash.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/csid/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/flash/msm_led_flash.o
+  CC      drivers/media/platform/msm/vidc_3x/msm_vidc_dcvs.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/cci/built-in.o
+  CC      drivers/media/platform/msm/vidc_3x/governors/msm_vidc_dyn_gov.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/pproc/cpp/built-in.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/pproc/built-in.o
+  CC      drivers/media/platform/msm/vidc_3x/governors/msm_vidc_table_gov.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/csiphy/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/flash/msm_led_trigger.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/flash/msm_led_i2c_trigger.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/eeprom/msm_otp.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/flash/adp1660.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/flash/msm_led_torch.o
+  CC      drivers/media/v4l2-core/v4l2-subdev.o
+  CC      drivers/media/media-entity.o
+  LD      drivers/media/platform/msm/vidc_3x/governors/built-in.o
+  LD      drivers/media/platform/msm/vidc_3x/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/ir_cut/msm_ir_cut.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/io/msm_camera_cci_i2c.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/io/msm_camera_qup_i2c.o
+  CC      drivers/media/v4l2-core/v4l2-clk.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/flash/built-in.o
+  CC      drivers/media/v4l2-core/v4l2-async.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/io/msm_camera_spi.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/ir_led/msm_ir_led.o
+  LD      drivers/media/media.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/ois/msm_ois.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/ir_cut/built-in.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/io/msm_camera_dt_util.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/eeprom/built-in.o
+  CC      drivers/media/v4l2-core/v4l2-compat-ioctl32.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/msm_sensor_init.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/msm_sensor_driver.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/io/msm_camera_tz_i2c.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/ir_led/built-in.o
+  CC      drivers/media/v4l2-core/v4l2-of.o
+  CC      drivers/media/v4l2-core/vb2-trace.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/ois/built-in.o
+  CC      drivers/media/v4l2-core/v4l2-trace.o
+  CC      drivers/media/v4l2-core/v4l2-mc.o
+  CC      drivers/media/platform/msm/camera_v2-legacy/sensor/msm_sensor.o
+  CC      drivers/media/v4l2-core/v4l2-common.o
+  CC      drivers/media/v4l2-core/v4l2-dv-timings.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/io/built-in.o
+  CC      drivers/media/v4l2-core/v4l2-mem2mem.o
+  CC      drivers/media/v4l2-core/videobuf2-core.o
+  CC      drivers/media/v4l2-core/videobuf2-v4l2.o
+  LD      drivers/media/v4l2-core/videodev.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/sensor/built-in.o
+  LD      drivers/media/platform/msm/camera_v2-legacy/built-in.o
+  LD      drivers/media/platform/msm/built-in.o
+  LD      drivers/media/platform/built-in.o
+  LD      drivers/media/v4l2-core/built-in.o
+  LD      drivers/media/built-in.o
+make[1]: *** [/home/ryoko/4.9.337kitkat_kernel/Makefile:1146: drivers] Error 2
+make[1]: Leaving directory '/home/ryoko/4.9.337kitkat_kernel/out'
+make: *** [Makefile:152: sub-make] Error 2
